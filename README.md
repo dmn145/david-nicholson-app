@@ -1,5 +1,14 @@
 # React + TypeScript + Vite
 
+# David Nicholson Issue Tracker
+
+This is a React + TypeScript issue tracking application.
+
+## Features
+- Displays issue list
+- Priority levels (Low, Medium, High)
+- Date formatting
+
 This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
 
 Currently, two official plugins are available:
